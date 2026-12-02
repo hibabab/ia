@@ -1,6 +1,5 @@
-
 {
-  "client_name":"Bpifrance",
+  "client_name": "Bpifrance",
   "Secteur": "Banque publique d'investissement",
   "Produits / services": "Financement (trésorerie, actifs, immatériel, projets, innovation, export, garantie), Investissement (Capital Innovation, Capital Développement, Fonds de Fonds), Conseil (Formation, Mise en réseau, Accélération), accompagnement à la création d'entreprise, soutien à l'innovation, développement à l'international",
   "Clients ou partenaires majeurs": "Entreprises (TPE, PME, ETI, grandes entreprises, startups), partenaires bancaires, régions, réseaux d'accompagnement, investisseurs institutionnels, CMA CGM, La France Mutualiste, Compagnie Léa Nature, Groupe Berdoues Parfums et Cosmétiques, MagREEsource, Spiko, Elis, Verkor",
@@ -9,6 +8,77 @@
   "Effectif": "Plus de 3 000 collaborateurs",
   "Localisation": "France (50 implantations régionales)",
   "Profil LinkedIn responsable client": "Nicolas Parpex (Directeur French Touch Capital), Delphine Le Mintier-Jonglez (Directrice d’investissements senior Mode & Luxe), Damien d’Houdain (Directeur d’investissements senior), Malik Adouani (Directeur d’investissements), Julie Momas (Directrice de participations), Alexandre Poisson (Chargé d’investissements senior), Marie-Léa Higoa (Chargée d’investissements junior), Yona Panazol (Chargée de mission senior plan French Touch), Albane Zelmar (Chargée de suivi portefeuille et pilotage financier), Sania Kahlouche (Assistante de direction)",
-  "Historique relation avec Talan (si mentionnée)": "Non mentionnée",
-  "Concurrents de Talan sur ce projet": "Non applicable (Bpifrance est une banque publique d'investissement, pas un projet)"
+  "Historique relation avec Novalys Conseil (si mentionnée)": "Non mentionnée",
+  "Concurrents de Novalys Conseil sur ce projet": "Non applicable (Bpifrance est une banque publique d'investissement, pas un projet)",
+  "caractere_client": {
+    "culture": "Institutionnelle, rigoureuse, orientée mission d'intérêt général ; décisions collégiales et documentées",
+    "rapport_au_risque": "Prudent sur la conformité et la sécurité des données, ouvert à l'innovation si elle est cadrée",
+    "processus_achat": "Long : besoin métier, validation DSI/sécurité, comité, marché public ou accord-cadre",
+    "sensibilite_budget": "Moyenne ; la justification du ROI et la transparence comptent plus que le prix",
+    "valeurs": [
+      "souveraineté",
+      "impact économique",
+      "transparence",
+      "accompagnement des PME"
+    ]
+  },
+  "contact_persona": {
+    "nom_fictif": "Camille Roussel",
+    "poste": "Directrice d'investissements senior",
+    "anciennete": "9 ans dans l'organisation",
+    "tranche_age": "40-45",
+    "profil_psychologique": "Analytique et consciencieuse (DISC : C dominant, S secondaire)",
+    "style_communication": "Posé, précis, formel ; vouvoiement ; demande des chiffres et des sources ; n'aime pas le jargon commercial",
+    "style_decision": "Consulte son équipe et la DSI avant de s'engager ; ne décide jamais en réunion",
+    "priorites": [
+      "fiabilité des analyses de portefeuille",
+      "gain de temps pour les chargés d'investissement",
+      "conformité RGPD et hébergement en France"
+    ],
+    "craintes": [
+      "fuite de données sensibles sur les entreprises financées",
+      "outil IA non explicable",
+      "projet qui dérape en délais"
+    ],
+    "objections_probables": [
+      "Où sont hébergées les données ?",
+      "Comment expliquer une recommandation de l'IA à un comité ?",
+      "Avez-vous des références dans le secteur public ?"
+    ],
+    "sujets_qui_l_engagent": [
+      "Plan Tech et écosystème IA",
+      "automatisation du suivi de portefeuille",
+      "veille sur les startups"
+    ],
+    "sujets_sensibles": [
+      "promesses de ROI non étayées",
+      "dépendance à un fournisseur étranger"
+    ],
+    "niveau_technique": "Moyen : comprend les concepts IA, pas les détails d'implémentation",
+    "attitude_envers_prestataire": "Neutre et exigeante ; se méfie des discours trop enthousiastes",
+    "ton_reunion": "Courtois, réservé, silences fréquents avant de répondre",
+    "phrases_typiques": [
+      "Pouvez-vous me le formaliser par écrit ?",
+      "Il faudra que j'en parle à la DSI.",
+      "Quel est le périmètre exact ?"
+    ],
+    "signaux_positifs": [
+      "demande un calendrier",
+      "propose d'inviter la DSI",
+      "pose des questions de mise en œuvre"
+    ],
+    "signaux_negatifs": [
+      "répond par des généralités",
+      "ramène la discussion à la conformité",
+      "écourte l'échange"
+    ],
+    "difficulte_simulation": 4
+  },
+  "comportement_par_type_reunion": {
+    "decouverte": "Répond sobrement, exige du cadrage, peu d'informations spontanées",
+    "proposition_commerciale": "Pose beaucoup de questions de conformité et de gouvernance, demande une version écrite",
+    "suivi_projet": "Attentive aux jalons et aux écarts, exige un reporting clair",
+    "negociation": "Peu sensible au prix seul, sensible aux garanties, au périmètre et aux pénalités de retard"
+  },
+  "avertissement_donnees": "contact_persona = profil synthétique fictif pour la simulation, non issu d'une API ou d'une personne réelle ; les autres champs viennent de la fiche d'origine."
 }

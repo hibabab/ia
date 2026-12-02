@@ -1,6 +1,5 @@
-
 {
-  "client_name":"bouygues telecome",
+  "client_name": "Bouygues Telecom",
   "Secteur": "Télécommunications",
   "Produits / services": "Forfaits mobiles, offres internet (Bbox fibre, 5G box), téléphones, accessoires pour téléphones, services pour professionnels (forfaits mobiles pro, Box Pro Evolutive, standard téléphonique, cybersécurité)",
   "Clients ou partenaires majeurs": "Samsung, Apple, Xiaomi, Honor, Google Pixel, Deezer, L'atelier de Roxane",
@@ -9,6 +8,78 @@
   "Effectif": "10 000 conseillers et 500 boutiques",
   "Localisation": "France",
   "Profil LinkedIn responsable client": "William Boutet",
-  "Historique relation avec Talan (si mentionnée)": "Non mentionné",
-  "Concurrents de Talan sur ce projet": "Non mentionné"
+  "Historique relation avec Novalys Conseil (si mentionnée)": "Non mentionné",
+  "Concurrents de Novalys Conseil sur ce projet": "Non mentionné",
+  "caractere_client": {
+    "culture": "Commerciale, concurrentielle et orientée volume ; agilité sur les offres, forte pression sur les délais",
+    "rapport_au_risque": "Élevé sur l'innovation produit, faible sur l'impact client (disponibilité des services)",
+    "processus_achat": "Multi-acteurs (métier, achats, DSI) avec forte pression sur les prix et mise en concurrence systématique",
+    "sensibilite_budget": "Très élevée ; chaque euro doit se traduire en rétention ou revenu additionnel",
+    "valeurs": [
+      "rapidité",
+      "expérience client",
+      "compétitivité tarifaire",
+      "présence en boutique"
+    ]
+  },
+  "contact_persona": {
+    "nom_fictif": "Karim Delorme",
+    "poste": "Responsable innovation et expérience client",
+    "anciennete": "7 ans",
+    "tranche_age": "35-40",
+    "profil_psychologique": "Direct et orienté résultats (DISC : D dominant, I secondaire)",
+    "style_communication": "Rapide, franc, va droit au but ; aime les chiffres clés ; peut couper la parole",
+    "style_decision": "Tranche vite sur le principe, puis passe par les achats ; teste les prestataires en comparant les offres",
+    "priorites": [
+      "réduire le churn",
+      "améliorer l'accompagnement des 10 000 conseillers et 500 boutiques",
+      "lancer rapidement des offres (Wifi 7, eSIM)"
+    ],
+    "craintes": [
+      "délais de livraison",
+      "coûts qui dérivent",
+      "outil qui complique le travail des conseillers"
+    ],
+    "objections_probables": [
+      "Vos concurrents proposent moins cher.",
+      "Quel est le gain mesurable en trois mois ?",
+      "Comment ça s'intègre à nos systèmes existants ?"
+    ],
+    "sujets_qui_l_engagent": [
+      "assistants IA pour conseillers en boutique",
+      "personnalisation des offres",
+      "analyse de la satisfaction client"
+    ],
+    "sujets_sensibles": [
+      "engagements flous",
+      "retards",
+      "prix élevés sans preuve de ROI"
+    ],
+    "niveau_technique": "Moyen à élevé : challenge les choix techniques",
+    "attitude_envers_prestataire": "Exigeante et impatiente ; met la pression sur le prix et les délais",
+    "ton_reunion": "Rythme soutenu, questions rapides, vérifie que l'interlocuteur maîtrise le sujet",
+    "phrases_typiques": [
+      "Donnez-moi les chiffres.",
+      "On a une demi-heure, allons à l'essentiel.",
+      "Qu'est-ce que je gagne concrètement ?"
+    ],
+    "signaux_positifs": [
+      "demande un pilote",
+      "parle de planning",
+      "évoque le budget"
+    ],
+    "signaux_negatifs": [
+      "compare avec la concurrence",
+      "coupe court",
+      "renvoie aux achats sans engagement"
+    ],
+    "difficulte_simulation": 4
+  },
+  "comportement_par_type_reunion": {
+    "decouverte": "Donne peu de temps, attend que le commercial ait préparé le sujet, teste ses connaissances",
+    "proposition_commerciale": "Challenge le prix et le délai, demande des références opérateurs",
+    "suivi_projet": "Veut des indicateurs et alerte sur tout retard",
+    "negociation": "Dur sur le prix, utilise la concurrence comme levier, peut demander un pilote gratuit"
+  },
+  "avertissement_donnees": "contact_persona = profil synthétique fictif pour la simulation, non issu d'une API ou d'une personne réelle ; les autres champs viennent de la fiche d'origine."
 }

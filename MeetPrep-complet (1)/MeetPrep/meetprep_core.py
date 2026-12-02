@@ -138,9 +138,7 @@ RÈGLES :
 - Répondez en français, 3 phrases maximum.
 """
 
-
-def client_reply(client_id: str, meeting_type: str, messages: list[dict],
-                 service: str = "", context: str = "") -> str:
+def client_reply(client_id, meeting_type, messages, service="", context="", scenario=None) -> str:
     """messages : [{"speaker": "ai" | "user", "text": "..."}] ; liste vide -> le client ouvre la réunion."""
     if client_id not in _profile_indexed:
         try:
@@ -153,18 +151,27 @@ def client_reply(client_id: str, meeting_type: str, messages: list[dict],
     if key not in _agents:
         _agents[key] = client_agent.build_client_agent(model, client_id, service)
 
+    system_prompt = build_system_prompt(client_id, meeting_type, service, context)
+
+    # Le scénario préparé par l'agent scénariste oriente le comportement du client simulé
+    if scenario:
+        system_prompt += (
+            "\n\nSCENARIO DE LA REUNION (à respecter pendant toute la réunion) :\n"
+            + json.dumps(scenario, ensure_ascii=False, indent=2)
+        )
+
     history = [
-        SystemMessage(content=build_system_prompt(client_id, meeting_type, service, context)),
+        SystemMessage(content=system_prompt),
         HumanMessage(content="Commencez la réunion par une salutation et une première question concrète."),
     ]
     for m in messages or []:
         history.append(AIMessage(content=m["text"]) if m["speaker"] == "ai" else HumanMessage(content=m["text"]))
 
-    result = _agents[key].invoke({"messages": history, "retries": 0},
-                             config={"recursion_limit": 20})
+    result = _agents[key].invoke(
+        {"messages": history, "retries": 0},
+        config={"recursion_limit": 20},
+    )
     return text_of(result["messages"][-1])
-
-
 # ------------------------------------------------------------------ mémoire de la réunion
 def extract_meeting_memory(client_id: str, meeting_type: str, service: str, transcript: list[dict],
                            context: str = "") -> dict:

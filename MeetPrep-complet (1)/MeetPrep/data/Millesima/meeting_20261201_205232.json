@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01T20:52:32",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci de m'accorder cet échange. Je suis preneur de comprendre ce que votre cabinet peut m'apporter, sachant que je cherche avant tout à optimiser mon organisation actuelle."
+    },
+    {
+      "speaker": "Manager",
+      "message": "est-ce que"
+    },
+    {
+      "speaker": "Client",
+      "message": "Oui, je vous écoute ? Vous étiez en train de dire \"est-ce que...\"."
+    },
+    {
+      "speaker": "Manager",
+      "message": "je me présente je suis du marocaine je suis une femme"
+    },
+    {
+      "speaker": "Client",
+      "message": "Enchantée. Pourriez-vous me dire précisément en quoi votre cabinet peut accompagner une entreprise comme la mienne ?"
+    }
+  ],
+  "evaluation": {
+    "score": 5,
+    "note_sur_10": 0.5,
+    "resume": "Le manager a fourni des interventions extrêmement courtes, incomplètes et inachevées, ne permettant pas de mener une phase de découverte professionnelle.",
+    "points_positifs": [
+      "A tenté de dire bonjour et d'amorcer une présentation."
+    ],
+    "points_a_ameliorer": [
+      "Compléter ses phrases au lieu de s'interrompre brusquement.",
+      "Structurer une véritable introduction et mener une phase de découverte.",
+      "Éviter les réponses de moins de 5 mots hors sujet."
+    ],
+    "justification": "Selon le barème, les réponses de moins de 5 mots, inachevées ou sans argument doivent recevoir une note entre 0 et 30/100 (et jamais plus de 10 si toutes les interventions sont si courtes). Le manager a bafouillé un début de phrase ('est-ce que') puis s'est mal présenté de manière confuse ('je me présente je suis du marocaine je suis une femme'), ce qui ne répond en rien aux attentes d'une réunion commerciale de découverte.",
+    "criteres": {
+      "clarte": 5,
+      "pertinence": 5,
+      "objections": 0,
+      "posture": 5,
+      "gestion_stress": 5
+    }
+  }
+}

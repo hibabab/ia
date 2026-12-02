@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-01T21:43:11",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci pour votre accueil. Je suis preneur d'un échange pour voir ce que vous proposez, car nous cherchons actuellement à optimiser notre organisation interne chez Novalys."
+    },
+    {
+      "speaker": "Manager",
+      "message": "un bonjour"
+    }
+  ],
+  "evaluation": {
+    "score": 5,
+    "note_sur_10": 0.5,
+    "resume": "Le manager a simplement répondu 'un bonjour' à l'intervention du client qui exprimait son besoin d'optimisation chez Novalys.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Fournir une réponse complète et professionnelle au lieu d'une phrase de moins de 5 mots.",
+      "Engager la phase de découverte en posant des questions ouvertes sur l'entreprise Novalys.",
+      "Faire preuve d'écoute active et structurer un accueil commercial adapté."
+    ],
+    "justification": "La réponse du manager fait moins de 5 mots ('un bonjour'), ce qui correspond directement à la tranche 0-30/100 (maximum 10 si toutes les réponses sont si courtes) selon le barème. Il n'y a aucun argument, aucune découverte menée et un manque flagrant de professionnalisme.",
+    "criteres": {
+      "clarte": 10,
+      "pertinence": 0,
+      "objections": 0,
+      "posture": 5,
+      "gestion_stress": 10
+    }
+  }
+}

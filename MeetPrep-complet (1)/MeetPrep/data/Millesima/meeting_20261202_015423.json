@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02T01:54:23",
+  "client_id": "millesimal",
+  "meeting_type": "presentation",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci de vous rendre disponible pour cette présentation. Pour commencer, pourriez-vous me présenter les grandes lignes de la solution que vous proposez aujourd'hui ?"
+    }
+  ],
+  "evaluation": {
+    "score": 0,
+    "note_sur_10": 0,
+    "resume": "Aucune réponse du manager : pas d'évaluation possible.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Répondre aux questions du client."
+    ],
+    "justification": "Le manager n'a rien répondu pendant la simulation.",
+    "criteres": {
+      "clarte": 0,
+      "pertinence": 0,
+      "objections": 0,
+      "posture": 0,
+      "gestion_stress": 0
+    }
+  }
+}

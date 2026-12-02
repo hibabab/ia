@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-01T21:54:31",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci de m'accorder cet échange. Pour commencer, pourriez-vous m'expliquer brièvement en quoi consiste votre offre principale chez Novalys Conseil et à quel type de besoin elle répond ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "oui je continue"
+    },
+    {
+      "speaker": "Client",
+      "message": "D'accord. Pourriez-vous me préciser comment cette offre se distingue concrètement des solutions concurrentes sur le marché ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "je suis ravi aujourd'hui j'ai décidé de faire et de parler sur mon propre solution et consulter une application pour la gestion bancaire elle contient plusieurs fonctionnalités tel que la gestion du compte les employés la gestion"
+    },
+    {
+      "speaker": "Client",
+      "message": "C'est intéressant, mais cette application de gestion bancaire est-elle conçue pour des banques traditionnelles ou plutôt pour des structures plus spécifiques comme des néo-banques ? Et comment assurez-vous la sécurité des données sensibles des clients ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "je suis ravi aujourd'hui j'ai décidé de faire et de parler sur mon propre solution et consulter une application pour la gestion bancaire elle contient plusieurs fonctionnalités tel que la gestion du compte les employés la gestion de travail et tout et"
+    },
+    {
+      "speaker": "Client",
+      "message": "Vous me décrivez à nouveau les fonctionnalités de votre application, mais j'aimerais savoir concrètement comment se déroule la mise en place de cette solution au sein d'une structure existante. Quels sont les délais et les prérequis techniques nécessaires ?"
+    }
+  ],
+  "evaluation": {
+    "score": 5,
+    "note_sur_10": 0.5,
+    "resume": "Le manager a fait preuve d'un manque total de professionnalisme, répétant des phrases incohérentes et hors sujet, ignorant les questions précises du client sur l'offre, la concurrence, le type de structure visée, la sécurité et les modalités de mise en place.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Éviter les réponses incohérentes ou hors sujet (« oui je continue », répétitions en boucle).",
+      "Répondre concrètement aux questions du client sur l'offre, la différenciation, la sécurité et la mise en place.",
+      "Adopter un ton professionnel et structuré.",
+      "Être attentif aux besoins et aux interrogations exprimés par le client au lieu de réciter un texte inadapté."
+    ],
+    "justification": "Toutes les interventions du manager sont extrêmement courtes, hors sujet ou constituent des répétitions incohérentes d'une même phrase (« je suis ravi aujourd'hui j'ai décidé de faire et de parler sur mon propre solution... »). Il ne répond à aucune des questions précises du client (concurrence, cible, sécurité, délais, prérequis). Selon le barème, les réponses vides, de moins de 5 mots (pour la première) ou sans argument pertinent et hors sujet se situent entre 0 et 30/100, et ne méritent pas plus de 10.",
+    "criteres": {
+      "clarte": 5,
+      "pertinence": 5,
+      "objections": 0,
+      "posture": 5,
+      "gestion_stress": 0
+    }
+  }
+}

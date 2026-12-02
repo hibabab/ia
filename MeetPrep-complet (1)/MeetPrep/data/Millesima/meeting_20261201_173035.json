@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01T17:30:35",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, et merci de prendre le temps de nous rencontrer aujourd'hui. Pour commencer, j'aimerais savoir en quoi votre approche se distingue concrètement des solutions que nous avons déjà pu étudier sur le marché pour nos projets digitaux."
+    },
+    {
+      "speaker": "Manager",
+      "message": "désolé pouvez-vous d'abord parler sur d'autres personnalité et vous êtes quelqu'un pour que je comprenne comment continuer à dans cette conversation"
+    },
+    {
+      "speaker": "Client",
+      "message": "Je ne suis pas sûre d'avoir bien saisi votre demande, pourriez-vous reformuler ce que vous aimeriez savoir pour qu'on puisse avancer ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "je veux savoir la route de qualité est-ce que vous êtes nerveuse ou pas est-ce que quels sont les choses que vous aime ou non"
+    },
+    {
+      "speaker": "Client",
+      "message": "Ah, je comprends ! Je m'appelle Isabelle Fontaine, je m'occupe de la partie e-commerce et data ici chez Millésima depuis un peu plus de huit ans maintenant. Je ne suis absolument pas nerveuse, rassurez-vous ! Ce que j'aime par-dessus tout, c'est l'échange constructif et le terrain, et ce que je n'apprécie guère, ce sont les solutions standardisées qui oublient notre ADN de négociant en vins fins."
+    },
+    {
+      "speaker": "Manager",
+      "message": "ok je vous remercie je reviens après juste 2 minutes"
+    },
+    {
+      "speaker": "Client",
+      "message": "Prenez votre temps, je suis là. Ne vous inquiétez pas, installez-vous confortablement et dites-moi quand vous êtes de retour."
+    },
+    {
+      "speaker": "Manager",
+      "message": "au revoir je décide de terminer pour aujourd'hui"
+    },
+    {
+      "speaker": "Client",
+      "message": "C'est noté, ce n'est que partie remise. N'hésitez pas à me relancer quand vous serez disponible pour que l'on reprenne notre discussion. Bonne journée à vous !"
+    }
+  ],
+  "evaluation": {
+    "score": 0,
+    "note_sur_10": 0.0,
+    "resume": "Le manager a débuté la réunion de manière incompréhensible, a demandé au client de parler de sa personnalité et de son niveau de stress, puis s'est absenté après 2 minutes avant de décider unilatéralement de mettre fin à la réunion.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Améliorer la clarté et la structure de la communication dès l'introduction",
+      "Adopter un ton et une posture professionnels (abandonner les questions déplacées sur la personnalité ou le stress)",
+      "Mener une véritable phase de découverte au lieu d'interrompre la réunion et de la quitter prématurément",
+      "Respecter le client et maintenir l'engagement commercial"
+    ],
+    "justification": "Toutes les interventions du manager sont soit incohérentes, soit hors sujet, soit extrêmement brèves. Le manager quitte la réunion de manière abrupte sans aucun motif valable, ce qui justifie un score plancher selon le barème (réponses vides, hors sujet ou abandon).",
+    "criteres": {
+      "clarte": 0,
+      "pertinence": 0,
+      "objections": 0,
+      "posture": 0,
+      "gestion_stress": 0
+    }
+  }
+}

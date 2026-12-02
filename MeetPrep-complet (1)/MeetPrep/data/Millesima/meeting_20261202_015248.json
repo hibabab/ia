@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02T01:52:48",
+  "client_id": "millesimal",
+  "meeting_type": "presentation",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci pour votre temps. Pour commencer, pourriez-vous me présenter concrètement les principales fonctionnalités de votre solution et comment elle s'articule avec nos besoins actuels ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "oui oui je le fais"
+    }
+  ],
+  "evaluation": {
+    "score": 10,
+    "note_sur_10": 1.0,
+    "resume": "Le manager répond de manière extrêmement brève et évasive à la demande du client de présenter les fonctionnalités de la solution.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Fournir une réponse argumentée et structurée au lieu d'une phrase de moins de 5 mots.",
+      "Présenter concrètement les fonctionnalités de la solution comme demandé par le client.",
+      "Adopter un ton professionnel et soigner la formulation."
+    ],
+    "justification": "La réponse du manager fait 4 mots ('oui oui je le fais'), ce qui correspond à la tranche 0 à 30/100 (et même moins de 10 selon le barème pour les réponses de moins de 5 mots sans argument). Aucune information sur la solution ou les besoins du client n'est apportée.",
+    "criteres": {
+      "clarte": 10,
+      "pertinence": 0,
+      "objections": 0,
+      "posture": 10,
+      "gestion_stress": 10
+    }
+  }
+}

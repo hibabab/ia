@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-01T22:07:41",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci de m'accorder cet échange. Pour commencer, pourriez-vous m'expliquer brièvement en quoi consiste votre offre principale chez Novalys Conseil et à quel type de besoin elle répond ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "ah oui je t'explique d'accord je peux pourriez-vous me répète la question s'il vous plaît"
+    },
+    {
+      "speaker": "Client",
+      "message": "Je vous demandais simplement en quoi consiste l'offre principale de Novalys Conseil et à quel type de besoin elle répond. C'est pour que je comprenne si cela correspond à nos enjeux actuels."
+    },
+    {
+      "speaker": "Manager",
+      "message": "autre point s'il vous plaît"
+    },
+    {
+      "speaker": "Client",
+      "message": "D'accord, passons à un autre sujet alors. Comment est-ce que vous accompagnez généralement vos clients lors de la mise en place de vos prestations ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "pouvez-vous me donner"
+    },
+    {
+      "speaker": "Client",
+      "message": "Il semble que votre phrase ait été coupée. Je voulais savoir quel type de résultats concrets vos clients obtiennent habituellement après votre accompagnement ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "pouvez-vous me donner"
+    },
+    {
+      "speaker": "Client",
+      "message": "Il y a un souci technique, votre phrase s'interrompt à chaque fois. Est-ce que vous m'entendez bien ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "oui je vous attends juste donne-moi vos besoins et je et je donne je vous propose notre service"
+    },
+    {
+      "speaker": "Client",
+      "message": "De notre côté, nous cherchons surtout à optimiser nos processus internes et à gagner en efficacité. Du coup, concrètement, comment votre service s'adapte-t-il à ce type d'enjeu ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "oui nous avons proposé Marco solo"
+    },
+    {
+      "speaker": "Client",
+      "message": "Je ne connais pas du tout ce \"Marco solo\". Pourriez-vous me préciser en quoi cela consiste et comment cela répond concrètement à notre besoin d'optimisation ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "oui nous avons proposé Marco solo"
+    },
+    {
+      "speaker": "Client",
+      "message": "Vous me reparlez de \"Marco solo\", mais cela ne me dit toujours rien. Est-ce un outil, une méthodologie spécifique, et surtout, qu'est-ce que cela va changer concrètement pour nos équipes au quotidien ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "nous avons utilisé la méthodologie Agile"
+    },
+    {
+      "speaker": "Client",
+      "message": "D'accord, vous utilisez la méthodologie Agile. Comment est-ce que cela se traduit concrètement dans vos interventions pour nous aider à optimiser nos processus internes ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "d'accord on revient à notre solution on revient mercredi alors je me présente"
+    },
+    {
+      "speaker": "Client",
+      "message": "Attendez, vous souhaitez qu'on décale notre échange à mercredi prochain ? Je ne comprends pas très bien, vous étiez en train de m'expliquer votre solution avec la méthodologie Agile."
+    }
+  ],
+  "evaluation": {
+    "score": 5,
+    "note_sur_10": 0.5,
+    "resume": "Le manager a fait preuve d'une incompétence totale lors de cette simulation : problèmes de communication majeurs (phrases coupées, demandes répétées pour répéter les questions), refus de répondre (« autre point s'il vous plaît »), incompréhension de la structure de l'entretien (présentation tardive au milieu de l'échange) et incapacité à pitcher l'offre de manière cohérente.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Améliorer la maîtrise de l'expression orale et éviter les phrases incomplètes ou incohérentes.",
+      "Structurer la découverte client au lieu de balayer les questions (« autre point s'il vous plaît »).",
+      "S'assurer du bon fonctionnement technique et de la clarté du discours.",
+      "Présenter l'offre et l'entreprise de manière professionnelle dès le début de l'entretien.",
+      "Éviter les réponses en boucle ou hors sujet (ex: « oui nous avons proposé Marco solo »)."
+    ],
+    "justification": "Toutes les interventions du manager sont soit des phrases incomplètes, soit des refus de répondre, soit des propos inadaptés. Selon le barème, les réponses de moins de 5 mots, hors sujet ou sans argument valent entre 0 et 30/100, et jamais plus de 10 si toutes les interventions sont de cette nature. Le score est donc fixé à 5/100.",
+    "criteres": {
+      "clarte": 0,
+      "pertinence": 0,
+      "objections": 0,
+      "posture": 10,
+      "gestion_stress": 0
+    }
+  }
+}

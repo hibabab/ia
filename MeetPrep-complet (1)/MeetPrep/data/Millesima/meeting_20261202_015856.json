@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02T01:58:56",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, merci de m'accorder ce temps. Pour commencer, pourriez-vous me présenter brièvement l'activité de Novalys Conseil et ce qui vous distingue sur votre marché ?"
+    }
+  ],
+  "evaluation": {
+    "score": 0,
+    "note_sur_10": 0,
+    "resume": "Aucune réponse du manager : pas d'évaluation possible.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Répondre aux questions du client."
+    ],
+    "justification": "Le manager n'a rien répondu pendant la simulation.",
+    "criteres": {
+      "clarte": 0,
+      "pertinence": 0,
+      "objections": 0,
+      "posture": 0,
+      "gestion_stress": 0
+    }
+  }
+}

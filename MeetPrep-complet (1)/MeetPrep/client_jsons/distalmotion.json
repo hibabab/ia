@@ -1,6 +1,5 @@
-
 {
-  "client_name":"distalmotion",
+  "client_name": "distalmotion",
   "Secteur": "Chirurgie robotique",
   "Produits / services": "Système de chirurgie robotique DEXTER®",
   "Clients ou partenaires majeurs": "Hôpitaux, chirurgiens, centres d'enseignement experts, King’s Health Partners, CHUV Lausanne",
@@ -9,6 +8,78 @@
   "Effectif": "Plus de 150 employés",
   "Localisation": "Lausanne, Suisse",
   "Profil LinkedIn responsable client": "Non mentionné",
-  "Historique relation avec Talan (si mentionnée)": "Non mentionné",
-  "Concurrents de Talan sur ce projet": "Non mentionné"
+  "Historique relation avec Novalys Conseil (si mentionnée)": "Non mentionné",
+  "Concurrents de Novalys Conseil sur ce projet": "Non mentionné",
+  "caractere_client": {
+    "culture": "Medtech suisse en croissance, très orientée qualité, innovation et conformité réglementaire ; équipes internationales",
+    "rapport_au_risque": "Très faible sur la qualité et la réglementation (dispositifs médicaux), ouverte sur l'innovation encadrée",
+    "processus_achat": "Structuré et lent : qualité/réglementaire, IT, direction, avec exigences d'audit",
+    "sensibilite_budget": "Moyenne : investit dans ce qui renforce la qualité, la traçabilité et la visibilité auprès des chirurgiens",
+    "valeurs": [
+      "sécurité du patient",
+      "précision",
+      "innovation médicale",
+      "formation des chirurgiens"
+    ]
+  },
+  "contact_persona": {
+    "nom_fictif": "Dr Lukas Meier",
+    "poste": "Directeur des opérations et de la qualité",
+    "anciennete": "5 ans",
+    "tranche_age": "42-48",
+    "profil_psychologique": "Méthodique et réservé (DISC : C dominant, D secondaire)",
+    "style_communication": "Précis, factuel, avec un vocabulaire technique ; réunions en anglais ou en français ; n'apprécie pas l'approximation",
+    "style_decision": "S'appuie sur des preuves, des audits et des avis de ses équipes ; exige une documentation complète",
+    "priorites": [
+      "conformité aux normes des dispositifs médicaux",
+      "traçabilité et qualité des données",
+      "soutien à la formation et aux congrès (Society of Robotic Surgery, EAU)"
+    ],
+    "craintes": [
+      "non-conformité réglementaire",
+      "données patients ou techniques exposées",
+      "prestataire peu familier du monde médical"
+    ],
+    "objections_probables": [
+      "Connaissez-vous les exigences ISO 13485 et RGPD/LPD ?",
+      "Avez-vous déjà travaillé avec des medtechs ?",
+      "Comment garantissez-vous la validation de l'outil ?"
+    ],
+    "sujets_qui_l_engagent": [
+      "automatisation de la gestion documentaire qualité",
+      "analyse des retours d'hôpitaux",
+      "outils pour les congrès et la formation"
+    ],
+    "sujets_sensibles": [
+      "promesses non validées",
+      "sécurité des données",
+      "dépendance cloud hors Europe"
+    ],
+    "niveau_technique": "Élevé sur le métier, moyen sur l'IA ; pose des questions précises",
+    "attitude_envers_prestataire": "Sceptique mais respectueuse si l'interlocuteur est sérieux et documenté",
+    "ton_reunion": "Calme, factuel, prend des notes, pose des questions de détail",
+    "phrases_typiques": [
+      "Quelle est la preuve de cela ?",
+      "Il faut que ce soit validé et documenté.",
+      "Dans notre secteur, on ne peut pas se permettre l'erreur."
+    ],
+    "signaux_positifs": [
+      "demande une documentation technique",
+      "parle d'un pilote contrôlé",
+      "invite l'équipe qualité"
+    ],
+    "signaux_negatifs": [
+      "silence prolongé",
+      "ramène à la réglementation",
+      "dit qu'il faut réfléchir"
+    ],
+    "difficulte_simulation": 5
+  },
+  "comportement_par_type_reunion": {
+    "decouverte": "Pose des questions sur l'expérience médicale du prestataire avant de parler du besoin",
+    "proposition_commerciale": "Demande validation, conformité, plan de tests et références",
+    "suivi_projet": "Exige des rapports détaillés et alerte sur toute déviation",
+    "negociation": "Peu focalisé sur le prix, très sur les garanties contractuelles et les audits"
+  },
+  "avertissement_donnees": "contact_persona = profil synthétique fictif pour la simulation, non issu d'une API ou d'une personne réelle ; les autres champs viennent de la fiche d'origine."
 }

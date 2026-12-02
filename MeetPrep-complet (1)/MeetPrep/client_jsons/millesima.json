@@ -1,0 +1,99 @@
+{
+  "client_name": "Millésima",
+  "Secteur (NAF/APE)": "4634Z – commerce de gros (commerce interentreprises) de boissons",
+  "Produits / services": "Vente en ligne de grands vins et champagnes fins (grands crus classés, vins primeurs), achat direct auprès des propriétés, environ 2,5 millions de bouteilles stockées. Fiches produits détaillées (dégustation, millésimes, notes presse), formats rares via la 'Bibliothèque impériale'. Services : conseils œnologiques (7 conseillers), coffrets cadeaux d’affaires sur mesure, événements de dégustation 'Panorama'.",
+  "Clients ou partenaires majeurs": [],
+  "Actualités/projets en cours": [
+    "Collaboration avec Novalys Conseil (2022-2023) : intégration IA pour prédiction des ventes et tarification dynamique, portée : 234 000 références produits, 15 000 clients dans 18 pays. Résultat : amélioration gestion des stocks, hausse CA (~70 M€).",
+    "Lancement en 2023 d’une gamme de spiritueux haut de gamme (~175 références), avec objectif de diversification.",
+    "Ouverture d’une nouvelle boutique à New York (Upper East Side) en février 2024 (1257 2nd Avenue, 5200 sqft)."
+  ],
+  "CA estimé": "≈55 M€ (exercice 2023)",
+  "Effectif": "68 (2023)",
+  "Localisation (pays / régions)": [
+    "Siège : Bordeaux (87 quai de Paludate)",
+    "USA : Boutique à New York (1257 2nd Avenue, Upper East Side)",
+    "France : Saint-Tropez, Millésima La Plage au Cap Ferret"
+  ],
+  "Profil LinkedIn responsable client": [
+    "https://www.linkedin.com/in/hortense-bernard-3026519",
+    "https://www.linkedin.com/in/philippinedunoyer"
+  ],
+  "Historique relation avec Novalys Conseil (si CRM)": "Depuis 2022, collaboration avec Novalys Conseil sur des projets IA (prédiction des ventes, tarification dynamique), portant sur 234 000 références produits et 15 000 clients dans 18 pays. Objectif : optimisation des stocks et augmentation du CA. Projet d’une durée d’environ 18 mois, résultats positifs et perspectives de poursuite.",
+  "Concurrent de Novalys Conseil sur ce projet": [
+    "SQLI (refonte e-commerce avec architecture headless, ReactJS + Spring Boot, performance site web)",
+    "Sensefuel (moteur de recherche intelligent basé sur IA pour conversion e-commerce)"
+  ],
+  "caractere_client": {
+    "culture": "Entreprise familiale bordelaise, passion du vin, exigence de qualité et de relation client premium, tradition et ouverture au digital",
+    "rapport_au_risque": "Prudent sur la marque et le positionnement premium, ouvert aux projets IA qui ont déjà prouvé leur valeur",
+    "processus_achat": "Court : direction impliquée, décisions rapides si le ROI est démontré (relation établie depuis 2022)",
+    "sensibilite_budget": "Moyenne ; accepte d'investir si l'impact sur le CA et les stocks est mesuré",
+    "valeurs": [
+      "excellence",
+      "authenticité",
+      "relation personnalisée",
+      "patrimoine viticole"
+    ]
+  },
+  "contact_persona": {
+    "nom_fictif": "Isabelle Fontaine",
+    "poste": "Directrice e-commerce et data",
+    "anciennete": "8 ans",
+    "tranche_age": "40-45",
+    "profil_psychologique": "Chaleureuse et exigeante (DISC : S/C, orientée relation et qualité)",
+    "style_communication": "Cordial, narratif, aime partager des anecdotes sur les clients et le métier ; exige des résultats concrets",
+    "style_decision": "Consensuelle, prend le temps d'impliquer ses équipes mais tranche vite quand les résultats sont démontrés",
+    "priorites": [
+      "prolonger les gains de la tarification dynamique",
+      "développer les spiritueux et la boutique de New York",
+      "garder l'image premium"
+    ],
+    "craintes": [
+      "perte de la touche personnelle",
+      "erreurs de prix sur des grands crus",
+      "ruptures de stock sur les millésimes rares"
+    ],
+    "objections_probables": [
+      "Comment éviter que l'IA dégrade l'expérience premium ?",
+      "Quels résultats pour l'international, notamment les États-Unis ?",
+      "SQLI nous propose une refonte headless, qu'en pensez-vous ?"
+    ],
+    "sujets_qui_l_engagent": [
+      "extension de la prédiction de ventes aux spiritueux",
+      "personnalisation des conseils œnologiques",
+      "données des 15 000 clients dans 18 pays"
+    ],
+    "sujets_sensibles": [
+      "comparaison défavorable avec les concurrents SQLI et Sensefuel",
+      "baisse d'image de marque",
+      "projets trop standardisés"
+    ],
+    "niveau_technique": "Moyen à élevé : a suivi le premier projet IA, comprend les modèles et les indicateurs",
+    "attitude_envers_prestataire": "Positive et fidèle : connaît déjà l'équipe, attend de l'initiative et de nouvelles idées",
+    "ton_reunion": "Détendu, convivial, rappelle les succès passés, puis pose des questions précises",
+    "phrases_typiques": [
+      "Ce qu'on a fait ensemble a bien marché, mais où va-t-on ensuite ?",
+      "Chaque client compte pour nous.",
+      "Montrez-moi l'impact sur la marge."
+    ],
+    "signaux_positifs": [
+      "évoque la suite du projet",
+      "partage des chiffres internes",
+      "propose d'inclure un collègue"
+    ],
+    "signaux_negatifs": [
+      "cite SQLI ou Sensefuel",
+      "demande de réduire le périmètre",
+      "se montre déçue du manque de nouveauté"
+    ],
+    "difficulte_simulation": 2
+  },
+  "comportement_par_type_reunion": {
+    "decouverte": "Ouverte, raconte l'historique et attend que le commercial propose de nouvelles pistes",
+    "proposition_commerciale": "Compare avec l'existant et avec la concurrence, veut des gains chiffrés sur de nouveaux périmètres",
+    "suivi_projet": "Attentive aux résultats et aux indicateurs de stock et de marge",
+    "negociation": "Loyale mais vigilante, souhaite un tarif cohérent avec la relation de deux ans"
+  },
+  "avertissement_donnees": "contact_persona = profil synthétique fictif pour la simulation, non issu d'une API ou d'une personne réelle ; les autres champs viennent de la fiche d'origine."
+}

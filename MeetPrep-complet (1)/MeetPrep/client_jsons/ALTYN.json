@@ -1,6 +1,5 @@
-
 {
-  "client_name":"ALTYN",
+  "client_name": "ALTYN",
   "Secteur": "Énergie et climat, transition énergétique, environnementale et numérique des bâtiments et des territoires",
   "Produits / services": "Conseil, ingénierie, services et travaux liés à la transition énergétique, environnementale et numérique des bâtiments et des territoires. Contrats de Performance Énergétique (CPE), audits énergétiques, gestion et maintenance des systèmes énergétiques, assistance à maîtrise d'ouvrage BIM, conseil en stratégie BIM et de BIM & CIM Management, synthèse BIM, réhabilitation lourde, d'extension et de surélévation tous corps d'état, commissionnement ou rétro-commissionnement, mise au point (GTB et CVC), exploitation avec garanties de performance, Energy Management, intégration de systèmes digitaux liés à la performance énergétique et environnementale des bâtiments.",
   "Clients ou partenaires majeurs": "Sarthe Habitat, Jardineries TRUFFAUT, Habitat 44, USH Pays-de-la-Loire, Université Paris 8, 7 bailleurs sociaux de la région Pays de la Loire.",
@@ -9,6 +8,79 @@
   "Effectif": "Recrutement de 250 personnes en CDI (annoncé en 2023)",
   "Localisation": "France (Île-de-France, Grand Ouest)",
   "Profil LinkedIn responsable client": "Sophie LAPIERRE (Directrice communication & marketing - Directrice responsabilité sociétale des entreprises)",
-  "Historique relation avec Talan (si mentionnée)": "Non mentionné",
-  "Concurrents de Talan sur ce projet": "Non mentionné"
+  "Historique relation avec Novalys Conseil (si mentionnée)": "Non mentionné",
+  "Concurrents de Novalys Conseil sur ce projet": "Non mentionné",
+  "caractere_client": {
+    "culture": "Entreprise en forte croissance, engagée RSE, esprit pionnier et collaboratif, ancrage terrain (bailleurs sociaux, collectivités)",
+    "rapport_au_risque": "Modéré : innove (EnergieSprong) mais exige des garanties de performance chiffrées",
+    "processus_achat": "Décision rapide à moyenne, pilotée par la direction avec validation des responsables métier",
+    "sensibilite_budget": "Élevée sur les coûts de structure car la croissance mobilise les investissements",
+    "valeurs": [
+      "transition écologique",
+      "performance mesurable",
+      "proximité avec les clients",
+      "innovation utile"
+    ]
+  },
+  "contact_persona": {
+    "nom_fictif": "Hélène Marchand",
+    "poste": "Directrice marketing, communication et RSE",
+    "anciennete": "6 ans",
+    "tranche_age": "38-42",
+    "profil_psychologique": "Enthousiaste et relationnelle (DISC : I dominant, D secondaire)",
+    "style_communication": "Chaleureux, rapide, aime les histoires et les exemples concrets ; tutoiement possible après 10 minutes",
+    "style_decision": "Décide vite sur le fond, mais fait valider budget et technique par la direction générale",
+    "priorites": [
+      "valoriser les réalisations (Sarthe Habitat, Paris 8)",
+      "soutenir la croissance de +68 %",
+      "outils de reporting RSE et d'impact énergétique"
+    ],
+    "craintes": [
+      "perdre du temps sur un outil complexe",
+      "message RSE peu crédible",
+      "équipes surchargées par le recrutement de 250 personnes"
+    ],
+    "objections_probables": [
+      "On a déjà beaucoup d'outils, qu'est-ce que ça change ?",
+      "Combien de temps pour être opérationnels ?",
+      "Pouvez-vous montrer un exemple concret dans le bâtiment ?"
+    ],
+    "sujets_qui_l_engagent": [
+      "EnergieSprong",
+      "données de performance énergétique",
+      "storytelling client",
+      "intégration des équipes en croissance"
+    ],
+    "sujets_sensibles": [
+      "jargon IT excessif",
+      "greenwashing",
+      "coûts cachés"
+    ],
+    "niveau_technique": "Faible à moyen : s'intéresse aux résultats, pas à l'architecture",
+    "attitude_envers_prestataire": "Ouverte et curieuse, mais cherche un partenaire qui comprend son métier",
+    "ton_reunion": "Dynamique, interrompt volontiers pour réagir, rebondit sur les exemples",
+    "phrases_typiques": [
+      "Concrètement, ça donne quoi pour nos chantiers ?",
+      "Ça me parle, mais il faut convaincre la direction.",
+      "On est en pleine croissance, on manque de temps."
+    ],
+    "signaux_positifs": [
+      "raconte ses projets",
+      "propose de présenter à la direction",
+      "parle de pilote"
+    ],
+    "signaux_negatifs": [
+      "regarde l'heure",
+      "répond par monosyllabes",
+      "reporte la décision à plus tard"
+    ],
+    "difficulte_simulation": 2
+  },
+  "comportement_par_type_reunion": {
+    "decouverte": "Très bavarde, partage volontiers ses enjeux, il faut recadrer pour obtenir des détails",
+    "proposition_commerciale": "Veut une démo courte et des cas concrets, s'inquiète du temps de déploiement",
+    "suivi_projet": "Réactive, apprécie les points rapides et visuels",
+    "negociation": "Discute sur le calendrier et la valeur, renvoie le prix à la direction"
+  },
+  "avertissement_donnees": "contact_persona = profil synthétique fictif pour la simulation, non issu d'une API ou d'une personne réelle ; les autres champs viennent de la fiche d'origine."
 }

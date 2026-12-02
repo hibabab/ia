@@ -1,29 +1,20 @@
 "use client"
 
-import { useState, useEffect } from "react"
 import { useRouter, useSearchParams } from "next/navigation"
+
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Separator } from "@/components/ui/separator"
-import {
-  ArrowLeft,
-  Play,
-  Building2,
-  Users,
-  TrendingUp,
-  MapPin,
-  Euro,
-  ExternalLink,
-  Target,
-  Briefcase,
-} from "lucide-react"
+
+// ==============================
+// DONNÉES CLIENTS
+// ==============================
 
 const clientsData = {
   millesimal: {
     name: "MILLÉSIMA",
     sector: "4634Z – commerce de gros (commerce interentreprises) de boissons",
-    logo: "🍷",
+    logo: "",
     products:
       "Vente en ligne de grands vins et champagnes fins (grands crus classés, vins primeurs), achat direct auprès des propriétés, environ 2,5 millions de bouteilles stockées. Fiches produits détaillées (dégustation, millésimes, notes presse), formats rares via la 'Bibliothèque impériale'. Services : conseils œnologiques (7 conseillers), coffrets cadeaux d'affaires sur mesure, événements de dégustation 'Panorama'.",
     clients: [],
@@ -39,7 +30,10 @@ const clientsData = {
       "USA : Boutique à New York (1257 2nd Avenue, Upper East Side)",
       "France : Saint-Tropez, Millésima La Plage au Cap Ferret",
     ],
-    linkedin: ["https://www.linkedin.com/in/hortense-bernard-3026519", "https://www.linkedin.com/in/philippinedunoyer"],
+    linkedin: [
+      "https://www.linkedin.com/in/hortense-bernard-3026519",
+      "https://www.linkedin.com/in/philippinedunoyer",
+    ],
     historique:
       "Depuis 2022, collaboration avec Novalys Conseil sur des projets IA (prédiction des ventes, tarification dynamique), portant sur 234 000 références produits et 15 000 clients dans 18 pays. Objectif : optimisation des stocks et augmentation du CA. Projet d'une durée d'environ 18 mois, résultats positifs et perspectives de poursuite.",
     concurrents: [
@@ -47,10 +41,12 @@ const clientsData = {
       "Sensefuel (moteur de recherche intelligent basé sur IA pour conversion e-commerce)",
     ],
   },
+
   altyn: {
     name: "ALTYN",
-    sector: "Énergie et climat, transition énergétique, environnementale et numérique des bâtiments et des territoires",
-    logo: "🏢",
+    sector:
+      "Énergie et climat, transition énergétique, environnementale et numérique des bâtiments et des territoires",
+    logo: "",
     products:
       "Conseil, ingénierie, services et travaux liés à la transition énergétique, environnementale et numérique des bâtiments et des territoires. Contrats de Performance Énergétique (CPE), audits énergétiques, gestion et maintenance des systèmes énergétiques, assistance à maîtrise d'ouvrage BIM, conseil en stratégie BIM et de BIM & CIM Management, synthèse BIM, réhabilitation lourde, d'extension et de surélévation tous corps d'état, commissionnement ou rétro-commissionnement, mise au point (GTB et CVC), exploitation avec garanties de performance, Energy Management, intégration de systèmes digitaux liés à la performance énergétique et environnementale des bâtiments.",
     clients: [
@@ -76,13 +72,22 @@ const clientsData = {
     historique: "Non mentionné",
     concurrents: ["Non mentionné"],
   },
+
   bouygues: {
     name: "Bouygues Telecom",
     sector: "Télécommunications",
-    logo: "📱",
+    logo: "",
     products:
       "Forfaits mobiles, offres internet (Bbox fibre, 5G box), téléphones, accessoires pour téléphones, services pour professionnels (forfaits mobiles pro, Box Pro Evolutive, standard téléphonique, cybersécurité)",
-    clients: ["Samsung", "Apple", "Xiaomi", "Honor", "Google Pixel", "Deezer", "L'atelier de Roxane"],
+    clients: [
+      "Samsung",
+      "Apple",
+      "Xiaomi",
+      "Honor",
+      "Google Pixel",
+      "Deezer",
+      "L'atelier de Roxane",
+    ],
     actualites: [
       "Promotion des Samsung Galaxy Z Fold/Flip",
       "Lancement de l'iPhone 16",
@@ -98,10 +103,11 @@ const clientsData = {
     historique: "Non mentionné",
     concurrents: ["Non mentionné"],
   },
+
   bpi: {
     name: "BPI France",
     sector: "Banque publique d'investissement",
-    logo: "🏦",
+    logo: "",
     products:
       "Financement (trésorerie, actifs, immatériel, projets, innovation, export, garantie), Investissement (Capital Innovation, Capital Développement, Fonds de Fonds), Conseil (Formation, Mise en réseau, Accélération), accompagnement à la création d'entreprise, soutien à l'innovation, développement à l'international",
     clients: [
@@ -141,14 +147,23 @@ const clientsData = {
       "Sania Kahlouche (Assistante de direction)",
     ],
     historique: "Non mentionnée",
-    concurrents: ["Non applicable (Bpifrance est une banque publique d'investissement, pas un projet)"],
+    concurrents: [
+      "Non applicable (Bpifrance est une banque publique d'investissement, pas un projet)",
+    ],
   },
+
   distalmotion: {
     name: "Distalmotion",
     sector: "Chirurgie robotique",
-    logo: "🤖",
+    logo: "",
     products: "Système de chirurgie robotique DEXTER®",
-    clients: ["Hôpitaux", "chirurgiens", "centres d'enseignement experts", "King's Health Partners", "CHUV Lausanne"],
+    clients: [
+      "Hôpitaux",
+      "chirurgiens",
+      "centres d'enseignement experts",
+      "King's Health Partners",
+      "CHUV Lausanne",
+    ],
     actualites: [
       "Participation à divers congrès et événements (Society of Robotic Surgery, American Hernia Society, EAU - Robotic Surgery Section, etc.)",
     ],
@@ -159,10 +174,11 @@ const clientsData = {
     historique: "Non mentionné",
     concurrents: ["Non mentionné"],
   },
+
   loreal: {
     name: "L'Oréal",
     sector: "Vente de vins et spiritueux",
-    logo: "💄",
+    logo: "",
     products:
       "Vins grands crus classés, champagnes, vins en primeurs, vins du monde, spiritueux (Whisky, Rhum, Cognac, Armagnac, Tequila, etc.)",
     clients: [
@@ -177,161 +193,254 @@ const clientsData = {
     localisation: ["Chais à Bordeaux"],
     linkedin: ["Non mentionné"],
     historique: "Non mentionnée",
-    concurrents: ["Non pertinent, car il s'agit d'un site de vente de vins, pas d'un projet impliquant Novalys Conseil."],
+    concurrents: [
+      "Non pertinent, car il s'agit d'un site de vente de vins, pas d'un projet impliquant Novalys Conseil.",
+    ],
   },
 }
 
+// ==============================
+// TYPES DE RENDEZ-VOUS
+// ==============================
+
 const meetingTypes = {
-  decouverte: { name: "Découverte", icon: "🔍" },
-  presentation: { name: "Présentation", icon: "📊" },
-  negociation: { name: "Négociation", icon: "🤝" },
-  crise: { name: "Gestion de crise", icon: "🚨" },
-  suivi: { name: "Suivi projet", icon: "📋" },
-  comite: { name: "Comité de décision", icon: "👥" },
+  decouverte: { name: "Découverte" },
+  presentation: { name: "Présentation" },
+  negociation: { name: "Négociation" },
+  crise: { name: "Gestion de crise" },
+  suivi: { name: "Suivi projet" },
+  comite: { name: "Comité de décision" },
 }
+
+// ==============================
+// COMPOSANT
+// ==============================
 
 export default function ClientInfo() {
   const router = useRouter()
   const searchParams = useSearchParams()
-  const [user, setUser] = useState<any>(null)
 
-  const clientId = searchParams?.get("client") || ""
-  const meetingTypeId = searchParams?.get("type") || ""
+  const clientId = searchParams.get("client") ?? ""
+  const meetingTypeId = searchParams.get("type") ?? ""
 
   const client = clientsData[clientId as keyof typeof clientsData]
-  const meetingType = meetingTypes[meetingTypeId as keyof typeof meetingTypes]
-
-  useEffect(() => {
-    // Pas de connexion : utilisateur par défaut
-    const userData =
-      (() => {
-        try {
-          const saved = localStorage.getItem("user")
-          return saved && JSON.parse(saved) ? saved : null
-        } catch {
-          return null // valeur illisible dans le navigateur : on repart sur l'utilisateur par défaut
-        }
-      })() ?? JSON.stringify({ name: "Test", email: "", role: "Manager" })
-    setUser(JSON.parse(userData))
-  }, [router])
+  const meetingType =
+    meetingTypes[meetingTypeId as keyof typeof meetingTypes]
 
   const handleLaunchSimulation = () => {
-    router.push(`/simulate?client=${clientId}&type=${meetingTypeId}`)
+    if (!client || !meetingType) return
+
+    router.push(
+      `/simulate?client=${encodeURIComponent(clientId)}&type=${encodeURIComponent(meetingTypeId)}`
+    )
   }
 
-  if (!user || !client || !meetingType) {
+  if (!client || !meetingType) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
-        <div className="animate-spin rounded-full h-32 w-32 border-b-2 border-blue-600"></div>
+      <div className="min-h-screen bg-[#F6F8FC] flex items-center justify-center px-5">
+        <Card className="w-full max-w-md rounded-2xl">
+          <CardContent className="flex flex-col items-center gap-4 p-6 text-center">
+            <h2 className="text-xl font-bold">
+              Fiche client introuvable
+            </h2>
+
+            <p className="text-sm text-slate-500">
+              Le client ou le type de rendez-vous est invalide.
+            </p>
+
+            <Button onClick={() => router.push("/")}>
+              Retour à l'accueil
+            </Button>
+          </CardContent>
+        </Card>
       </div>
     )
   }
 
   return (
-    <div className="min-h-screen bg-gray-50">
-      {/* Header */}
-      <header className="bg-white border-b px-4 py-4 sticky top-0 z-50">
-        <div className="container mx-auto">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2 sm:space-x-4 flex-1 min-w-0">
-              <Button
-                variant="ghost"
-                onClick={() => router.push("/")}
-                className="flex items-center space-x-2 flex-shrink-0"
-              >
-                <ArrowLeft className="w-4 h-4" />
-                <span className="hidden sm:inline">Retour</span>
-              </Button>
-              <div className="flex items-center space-x-2 sm:space-x-3 min-w-0">
-                <div className="text-2xl sm:text-3xl flex-shrink-0">{client.logo}</div>
-                <div className="min-w-0">
-                  <h1 className="text-lg sm:text-2xl font-bold truncate">{client.name}</h1>
-                  <div className="flex items-center space-x-2 flex-wrap">
-                    <Badge variant="outline" className="text-xs">
-                      {meetingType.icon} {meetingType.name}
-                    </Badge>
-                    <Badge variant="secondary" className="text-xs">
-                      Préparation
-                    </Badge>
-                  </div>
+    <div className="min-h-screen bg-[#F6F8FC] text-slate-900">
+
+      {/* HEADER */}
+      <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
+        <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between px-5 lg:px-8">
+
+          <div className="flex items-center gap-4">
+           
+            <Button
+  variant="ghost"
+  size="sm"
+  onClick={() => router.push("/")}
+  className="rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-900"
+>
+  Retour
+</Button>
+
+            <div className="hidden h-8 w-px bg-slate-200 sm:block" />
+
+            <div>
+              <h1 className="text-base font-bold tracking-tight">
+                Fiche client
+              </h1>
+
+              <p className="hidden text-xs text-slate-500 sm:block">
+                Préparation du rendez-vous
+              </p>
+            </div>
+          </div>
+
+          <Button
+            onClick={handleLaunchSimulation}
+            className="h-10 rounded-xl bg-blue-600 px-4 text-white hover:bg-blue-700"
+          >
+           
+            <span className="hidden sm:inline">
+              Lancer la simulation
+            </span>
+
+            <span className="sm:hidden">
+              Lancer
+            </span>
+          </Button>
+
+        </div>
+      </header>
+
+      <main className="mx-auto max-w-7xl space-y-7 px-5 py-8 lg:px-8 lg:py-10">
+
+        {/* INTRO */}
+        <section className="relative overflow-hidden rounded-3xl border border-slate-200 bg-[#E5F0F8] px-6 py-7 sm:px-9 sm:py-9">
+
+          <div className="pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full border border-blue-200/50" />
+
+          <div className="pointer-events-none absolute right-0 top-10 h-40 w-40 rounded-full bg-blue-300/20 blur-3xl" />
+
+          <div className="relative z-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-center">
+
+            <div className="flex items-start gap-4">
+
+
+              <div className="space-y-2">
+
+                <Badge className="border border-blue-200 bg-white/70 text-blue-700 hover:bg-white/70">
+                  Préparation commerciale
+                </Badge>
+
+                <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+                  {client.name}
+                </h2>
+
+                <p className="max-w-2xl text-sm leading-6 text-slate-600">
+                  {client.sector}
+                </p>
+
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <Badge className="border-0 bg-blue-600 text-white hover:bg-blue-600">
+                    {meetingType.name}
+                  </Badge>
+
+                  <Badge
+                    variant="outline"
+                    className="border-blue-200 bg-white/60 text-slate-600"
+                  >
+                    Fiche de préparation
+                  </Badge>
                 </div>
+
               </div>
             </div>
 
             <Button
               onClick={handleLaunchSimulation}
-              className="bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 flex-shrink-0 text-sm sm:text-base"
-              size="sm"
+              className="h-12 rounded-xl bg-blue-600 px-6 font-semibold text-white shadow-sm hover:bg-blue-700"
             >
-              <Play className="w-4 h-4 mr-1 sm:mr-2" />
-              <span className="hidden sm:inline">Lancer la simulation</span>
-              <span className="sm:hidden">Lancer</span>
+            
+              Démarrer
             </Button>
+
           </div>
-        </div>
-      </header>
+        </section>
 
-      <div className="container mx-auto px-4 py-4 sm:py-6 lg:py-8">
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
-          {/* Informations principales */}
-          <div className="lg:col-span-2 space-y-4 sm:space-y-6">
-            {/* Vue d'ensemble */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="flex items-center space-x-2 text-lg sm:text-xl">
-                  <Building2 className="w-5 h-5 text-blue-600" />
-                  <span>Vue d'ensemble</span>
+        {/* CONTENT */}
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+
+          {/* MAIN */}
+          <div className="space-y-5 lg:col-span-2">
+
+            {/* OVERVIEW */}
+            <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <CardHeader className="pb-3">
+                <CardTitle className="text-base">
+                  Présentation de l'entreprise
                 </CardTitle>
               </CardHeader>
-              <CardContent className="space-y-4">
+
+              <CardContent className="space-y-5">
                 <div>
-                  <h4 className="font-semibold mb-2 text-sm sm:text-base">Secteur d'activité</h4>
-                  <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{client.sector}</p>
+                  <p className="mb-2 text-sm font-semibold text-slate-800">
+                    Secteur d'activité
+                  </p>
+
+                  <p className="text-sm leading-6 text-slate-600">
+                    {client.sector}
+                  </p>
                 </div>
 
-                <Separator />
+                <div className="border-t border-slate-100 pt-4">
+                  <p className="mb-2 text-sm font-semibold text-slate-800">
+                    Produits & Services
+                  </p>
 
-                <div>
-                  <h4 className="font-semibold mb-2 text-sm sm:text-base">Produits & Services</h4>
-                  <p className="text-gray-700 leading-relaxed text-sm sm:text-base">{client.products}</p>
+                  <p className="text-sm leading-7 text-slate-600">
+                    {client.products}
+                  </p>
                 </div>
               </CardContent>
             </Card>
 
-            {/* Actualités et projets */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="flex items-center space-x-2 text-lg sm:text-xl">
-                  <TrendingUp className="w-5 h-5 text-green-600" />
-                  <span>Actualités & Projets en cours</span>
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-3">
-                  {client.actualites.map((actualite, index) => (
-                    <div key={index} className="flex items-start space-x-3 p-3 bg-green-50 rounded-lg">
-                      <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
-                      <p className="text-sm text-gray-700 leading-relaxed">{actualite}</p>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Clients et partenaires */}
-            {client.clients.length > 0 && (
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2 text-lg sm:text-xl">
-                    <Users className="w-5 h-5 text-purple-600" />
-                    <span>Clients & Partenaires majeurs</span>
+            {/* NEWS */}
+            {client.actualites.length > 0 && (
+              <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <CardHeader className="pb-3">
+                  <CardTitle className="text-base">
+                    Actualités & projets
                   </CardTitle>
                 </CardHeader>
+
+                <CardContent className="space-y-3">
+                  {client.actualites.map((actualite, index) => (
+                    <div
+                      key={index}
+                      className="flex items-start gap-3 rounded-xl bg-slate-50 p-3.5"
+                    >
+                      <div className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-blue-500" />
+
+                      <p className="text-sm leading-6 text-slate-600">
+                        {actualite}
+                      </p>
+                    </div>
+                  ))}
+                </CardContent>
+              </Card>
+            )}
+
+            {/* CLIENTS */}
+            {client.clients.length > 0 && (
+              <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+                <CardHeader className="pb-3">
+                  <CardTitle className="text-base">
+                    Clients & partenaires
+                  </CardTitle>
+                </CardHeader>
+
                 <CardContent>
                   <div className="flex flex-wrap gap-2">
-                    {client.clients.map((clientName, index) => (
-                      <Badge key={index} variant="outline" className="text-xs sm:text-sm">
-                        {clientName}
+                    {client.clients.map((name, index) => (
+                      <Badge
+                        key={index}
+                        variant="outline"
+                        className="rounded-lg border-slate-200 bg-slate-50 px-3 py-1.5 text-slate-600"
+                      >
+                        {name}
                       </Badge>
                     ))}
                   </div>
@@ -339,147 +448,197 @@ export default function ClientInfo() {
               </Card>
             )}
 
-            {/* Historique Novalys Conseil */}
-            {client.historique !== "Non mentionné" && client.historique !== "Non mentionnée" && (
-              <Card className="border-blue-200 bg-blue-50">
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2 text-blue-800 text-lg sm:text-xl">
-                    <Briefcase className="w-5 h-5" />
-                    <span>Historique relation avec Novalys Conseil</span>
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-blue-900 leading-relaxed text-sm sm:text-base">{client.historique}</p>
-                </CardContent>
-              </Card>
-            )}
-          </div>
-
-          {/* Sidebar informations clés */}
-          <div className="space-y-4 sm:space-y-6">
-            {/* Métriques clés */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-base sm:text-lg">Métriques clés</CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-4">
-                <div className="flex items-start space-x-3">
-                  <Euro className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
-                  <div className="min-w-0">
-                    <p className="text-xs sm:text-sm text-gray-600">Chiffre d'affaires</p>
-                    <p className="font-semibold text-sm sm:text-base break-words">{client.ca}</p>
-                  </div>
-                </div>
-
-                <div className="flex items-start space-x-3">
-                  <Users className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                  <div className="min-w-0">
-                    <p className="text-xs sm:text-sm text-gray-600">Effectif</p>
-                    <p className="font-semibold text-sm sm:text-base break-words">{client.effectif}</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Localisation */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="flex items-center space-x-2 text-base sm:text-lg">
-                  <MapPin className="w-5 h-5 text-red-600" />
-                  <span>Localisation</span>
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-2">
-                  {client.localisation.map((location, index) => (
-                    <div key={index} className="flex items-start space-x-2">
-                      <div className="w-2 h-2 bg-red-500 rounded-full mt-2 flex-shrink-0"></div>
-                      <p className="text-xs sm:text-sm text-gray-700 break-words">{location}</p>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Contacts LinkedIn */}
-            {client.linkedin.length > 0 && client.linkedin[0] !== "Non mentionné" && (
-              <Card>
-                <CardHeader>
-                  <CardTitle className="flex items-center space-x-2 text-base sm:text-lg">
-                    <ExternalLink className="w-5 h-5 text-blue-600" />
-                    <span>Contacts clés</span>
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="space-y-2">
-                    {client.linkedin.map((contact, index) => (
-                      <div key={index} className="text-xs sm:text-sm">
-                        {contact.startsWith("http") ? (
-                          <a
-                            href={contact}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="text-blue-600 hover:underline flex items-center space-x-1 break-all"
-                          >
-                            <span>Profil LinkedIn</span>
-                            <ExternalLink className="w-3 h-3 flex-shrink-0" />
-                          </a>
-                        ) : (
-                          <p className="text-gray-700 break-words">{contact}</p>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
-            )}
-
-            {/* Concurrents */}
-            {client.concurrents.length > 0 &&
-              client.concurrents[0] !== "Non mentionné" &&
-              !client.concurrents[0].includes("Non applicable") && (
-                <Card className="border-orange-200 bg-orange-50">
-                  <CardHeader>
-                    <CardTitle className="flex items-center space-x-2 text-orange-800 text-base sm:text-lg">
-                      <Target className="w-5 h-5" />
-                      <span>Concurrents identifiés</span>
+            {/* HISTORY */}
+            {client.historique !== "Non mentionné" &&
+              client.historique !== "Non mentionnée" && (
+                <Card className="rounded-2xl border border-blue-200 bg-white shadow-sm">
+                  <CardHeader className="pb-3">
+                    <CardTitle className="text-base">
+                      Relation avec Novalys Conseil
                     </CardTitle>
                   </CardHeader>
+
                   <CardContent>
-                    <div className="space-y-2">
-                      {client.concurrents.map((concurrent, index) => (
-                        <div
-                          key={index}
-                          className="text-xs sm:text-sm text-orange-900 bg-orange-100 p-2 rounded break-words"
-                        >
-                          {concurrent}
-                        </div>
-                      ))}
+                    <div className="rounded-xl bg-blue-50 p-4">
+                      <p className="text-sm leading-7 text-slate-700">
+                        {client.historique}
+                      </p>
                     </div>
                   </CardContent>
                 </Card>
               )}
 
-            {/* Conseils simulation */}
-            <Card className="border-green-200 bg-green-50">
-              <CardHeader>
-                <CardTitle className="flex items-center space-x-2 text-green-800 text-base sm:text-lg">
-                  <Target className="w-5 h-5" />
-                  <span>Conseils pour la simulation</span>
+          </div>
+
+          {/* SIDEBAR */}
+          <aside className="space-y-5">
+
+            {/* KEY METRICS */}
+            <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <CardHeader className="pb-3">
+                <CardTitle className="text-base">
+                  Informations clés
                 </CardTitle>
               </CardHeader>
-              <CardContent>
-                <div className="space-y-2 text-xs sm:text-sm text-green-900">
-                  <p>• Préparez-vous aux questions sur l'historique Novalys Conseil</p>
-                  <p>• Mettez en avant les succès passés</p>
-                  <p>• Soyez prêt à différencier vs concurrents</p>
-                  <p>• Adaptez votre discours au secteur d'activité</p>
+
+              <CardContent className="space-y-4">
+
+                <div className="flex items-start gap-3 rounded-xl bg-slate-50 p-3">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-600">
+                    €
+                  </div>
+
+                  <div>
+                    <p className="text-xs text-slate-500">
+                      Chiffre d'affaires
+                    </p>
+
+                    <p className="mt-1 text-sm font-semibold text-slate-800">
+                      {client.ca}
+                    </p>
+                  </div>
                 </div>
+
+                <div className="flex items-start gap-3 rounded-xl bg-slate-50 p-3">
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-600">
+                    <span className="text-sm font-bold">#</span>
+                  </div>
+
+                  <div>
+                    <p className="text-xs text-slate-500">
+                      Effectif
+                    </p>
+
+                    <p className="mt-1 text-sm font-semibold text-slate-800">
+                      {client.effectif}
+                    </p>
+                  </div>
+                </div>
+
               </CardContent>
             </Card>
-          </div>
+
+            {/* LOCATION */}
+            <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <CardHeader className="pb-3">
+                <CardTitle className="text-base">
+                  Localisation
+                </CardTitle>
+              </CardHeader>
+
+              <CardContent className="space-y-3">
+                {client.localisation.map((location, index) => (
+                  <div key={index} className="flex items-start gap-2">
+                    <div className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-blue-500" />
+
+                    <p className="text-sm leading-6 text-slate-600">
+                      {location}
+                    </p>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+
+            {/* CONTACTS */}
+            {client.linkedin.length > 0 &&
+              client.linkedin[0] !== "Non mentionné" && (
+                <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+                  <CardHeader className="pb-3">
+                    <CardTitle className="text-base">
+                      Contacts
+                    </CardTitle>
+                  </CardHeader>
+
+                  <CardContent className="space-y-3">
+                    {client.linkedin.map((contact, index) => (
+                      <div key={index} className="text-sm">
+                        {contact.startsWith("http") ? (
+                          <a
+                            href={contact}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-blue-600 hover:underline"
+                          >
+                            Profil LinkedIn ↗
+                          </a>
+                        ) : (
+                          <p className="leading-6 text-slate-600">
+                            {contact}
+                          </p>
+                        )}
+                      </div>
+                    ))}
+                  </CardContent>
+                </Card>
+              )}
+
+            {/* COMPETITORS */}
+            {client.concurrents.length > 0 &&
+              client.concurrents[0] !== "Non mentionné" &&
+              !client.concurrents[0].includes("Non applicable") && (
+                <Card className="rounded-2xl border border-slate-200 bg-white shadow-sm">
+                  <CardHeader className="pb-3">
+                    <CardTitle className="text-base">
+                      Concurrents
+                    </CardTitle>
+                  </CardHeader>
+
+                  <CardContent className="space-y-2">
+                    {client.concurrents.map((competitor, index) => (
+                      <div
+                        key={index}
+                        className="rounded-xl bg-slate-50 p-3 text-sm leading-6 text-slate-600"
+                      >
+                        {competitor}
+                      </div>
+                    ))}
+                  </CardContent>
+                </Card>
+              )}
+
+            {/* SIMULATION TIPS */}
+            <Card className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+              <div className="bg-[#E5F0F8] p-4">
+                <h3 className="font-semibold text-slate-900">
+                  Préparez votre rendez-vous
+                </h3>
+
+                <p className="mt-1 text-sm leading-6 text-slate-600">
+                  Gardez ces points en tête pendant votre simulation.
+                </p>
+              </div>
+
+              <CardContent className="space-y-3 p-4">
+                {[
+                  "Renseignez-vous sur l'entreprise et ses enjeux.",
+                  "Identifiez les besoins potentiels du client.",
+                  "Adaptez votre argumentation à son secteur.",
+                  "Préparez-vous aux objections.",
+                ].map((tip, index) => (
+                  <div key={index} className="flex items-start gap-2">
+                    <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs font-semibold text-blue-700">
+                      {index + 1}
+                    </div>
+
+                    <p className="text-sm leading-6 text-slate-600">
+                      {tip}
+                    </p>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+
+          </aside>
         </div>
-      </div>
+
+        {/* FOOTER */}
+        <footer className="border-t border-slate-200 pt-6 pb-2">
+          <p className="text-center text-xs text-slate-400">
+            MeetPrep · Plateforme intelligente de simulation commerciale
+          </p>
+        </footer>
+
+      </main>
     </div>
   )
 }

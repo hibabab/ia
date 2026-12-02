@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02T01:45:52",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour et merci de m'accorder ce temps. Pour commencer, pourriez-vous me présenter brièvement l'activité de Novalys Conseil et les types d'accompagnement que vous proposez ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "ben oui"
+    },
+    {
+      "speaker": "Client",
+      "message": "Très bien, pourriez-vous m'en dire plus sur la manière dont vous adaptez cet accompagnement aux besoins spécifiques de notre secteur d'activité ?"
+    }
+  ],
+  "evaluation": {
+    "score": 5,
+    "note_sur_10": 0.5,
+    "resume": "Le manager a fourni une réponse extrêmement laconique (\"ben oui\") à la première question du client, sans présenter l'activité de Novalys Conseil, puis n'a fourni aucune réponse textuelle suite à la relance du client.",
+    "points_positifs": [],
+    "points_a_ameliorer": [
+      "Développer les réponses au lieu de dire simplement \"ben oui\".",
+      "Présenter l'activité et les accompagnements de l'entreprise comme demandé par le client.",
+      "Répondre aux questions de découverte du client et maintenir la conversation commerciale."
+    ],
+    "justification": "Conformément au barème, les réponses de moins de 5 mots et sans argument se voient attribuer une note comprise entre 0 et 30/100. Le manager n'a fourni qu'un laconique \"ben oui\" de deux mots sans aucun contenu professionnel, ce qui justifie la note minimale de 5/100.",
+    "criteres": {
+      "clarte": 5,
+      "pertinence": 5,
+      "objections": 0,
+      "posture": 5,
+      "gestion_stress": 5
+    }
+  }
+}

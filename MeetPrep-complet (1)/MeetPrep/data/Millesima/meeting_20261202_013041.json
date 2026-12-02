@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-02T01:30:41",
+  "client_id": "millesimal",
+  "meeting_type": "decouverte",
+  "service": "",
+  "context": "",
+  "transcript": [
+    {
+      "speaker": "Client",
+      "message": "Bonjour, et merci de m'accorder ce temps. De notre côté, nous cherchons actuellement à mieux structurer notre démarche et j'aimerais comprendre ce que Novalys Conseil propose pour nous accompagner."
+    },
+    {
+      "speaker": "Manager",
+      "message": "tu veux t'attends chez une valise conseil elle nous accompagnons les entreprises de l'amélioration et l'organisation de la circulation de leur projet commence par une compréhension de Google accompagnement adapté à votre situation avec télécommandation concret et suivi pour vous aider à les mettre en place pour mieux orienter voulez-vous me dire s'il vous plaît votre activité est sur la paix que vous souhaitez passer par contre"
+    },
+    {
+      "speaker": "Client",
+      "message": "Bonjour. Nous sommes une entreprise de taille intermédiaire dans le secteur des services, et nous faisons face à des difficultés pour coordonner nos projets transverses. Concrètement, comment se déroule votre phase de diagnostic initiale avant de formuler vos recommandations ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "merci pour votre précision de votre carte au plaisir équipe et toi collaborer sur des projets traverse de notre diagnostic initiale de rouge généralement en 4 étapes réunion entretien avec le collaborateur et restitution du diagnostic"
+    },
+    {
+      "speaker": "Client",
+      "message": "D'accord, je vois les grandes lignes. Combien de temps dure généralement cette phase d'entretiens et d'analyse avant d'arriver à la restitution ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "madame désolé je peux prendre juste 5 secondes je viens"
+    },
+    {
+      "speaker": "Client",
+      "message": "Pas de problème, prenez le temps qu'il vous faut, je vous écoute dès que vous êtes disponible."
+    },
+    {
+      "speaker": "Manager",
+      "message": "d'accord on revient pouvez-vous me mettre la question"
+    },
+    {
+      "speaker": "Client",
+      "message": "Je vous demandais combien de temps dure généralement cette phase d'entretiens et d'analyse avant d'arriver à la restitution."
+    },
+    {
+      "speaker": "Manager",
+      "message": "bien sûr pour une entreprise de votre généralement entre deux et quatre semaines selon le nombre d'équipe impliqués et la complexité de votre organisation première semaine 4e semaine les entretiens et avec les responsable et le collaborateur 3e semaine à la liste de plus identification de son fonctionnement 4e semaine la préparation et réception de diagnostic avec nos recommandations"
+    },
+    {
+      "speaker": "Client",
+      "message": "C'est assez rapide, ce qui est un bon point. Est-ce que cette phase implique une forte mobilisation de nos équipes en interne, ou vos consultants gèrent-ils la majeure partie du travail ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "papi de travail effectivement pris en charge par nous consultant afin de limiter et la chambre de vos équipes cependant votre collaboration reste au silencieux pour garantir l'appartement du diagnostic nous aurons principalement besoin de quelques entretiens ciblés avec les responsables de certains collaborateurs l'accès de la et elle a l'interrupteur interruption pour faciliter les échanges coordonnées de rendez-vous madame j'espère que je répondre à toutes vos questions maintenant je dois quitter et non sera une autre réunion"
+    },
+    {
+      "speaker": "Client",
+      "message": "C'est très clair, merci pour ces précisions sur la charge de travail. Je comprends que vous devez y aller, nous pourrons donc fixer une prochaine date pour aborder la suite."
+    },
+    {
+      "speaker": "Manager",
+      "message": "jeudi prochain ça vous convient pour le combien"
+    },
+    {
+      "speaker": "Client",
+      "message": "Jeudi prochain me convient tout à fait pour faire le point. À quelle heure seriez-vous disponible ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "8h du matin"
+    },
+    {
+      "speaker": "Client",
+      "message": "Huit heures du matin, c'est un peu tôt pour moi, est-ce qu'il vous serait possible de décaler cela un peu plus tard dans la matinée ?"
+    },
+    {
+      "speaker": "Manager",
+      "message": "ok comme vous convient choisir l'heure et envoie un mail et on discutera"
+    },
+    {
+      "speaker": "Client",
+      "message": "Parfait, je vous envoie un e-mail avec un créneau plus tard dans la matinée. Bonne journée et à jeudi prochain !"
+    }
+  ],
+  "evaluation": {
+    "score": 15,
+    "note_sur_10": 1.5,
+    "resume": "Le manager a mené une réunion de découverte très maladroite pour Novalys Conseil, marquée par de graves problèmes de compréhension liés à la reconnaissance vocale, une interruption en plein milieu de l'échange, un départ précipité, et une proposition de rendez-vous à 8h du matin peu adaptée.",
+    "points_positifs": [
+      "Le manager a tenté de donner une structure en 4 étapes pour le diagnostic."
+    ],
+    "points_a_ameliorer": [
+      "Problèmes majeurs de clarté et de formulation (probablement dus à un outil de retranscription défectueux ou un manque d'articulation).",
+      "Interruption de l'appel en plein milieu ('je peux prendre juste 5 secondes je viens').",
+      "Départ précipité de la réunion sans ménagement.",
+      "Proposition d'un horaire trop matinal (8h du matin) et manque de professionnalisme dans la gestion de l'agenda ('choisir l'heure et envoie un mail')."
+    ],
+    "justification": "La prestation du manager est largement en dessous des standards professionnels attendus. Entre les phrases incompréhensibles au début, l'interruption en séance, la gestion brutale de la fin de réunion et le manque d'écoute sur les horaires, la note globale est très faible, se situant dans la tranche des réponses hors-sujet ou de mauvaise qualité (0-30/100).",
+    "criteres": {
+      "clarte": 10,
+      "pertinence": 20,
+      "objections": 20,
+      "posture": 10,
+      "gestion_stress": 10
+    }
+  }
+}
